@@ -1,0 +1,4 @@
+2026-02-03 09:50:38,750 - bot.orders - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-02-03 09:50:38,750 - bot.orders - ERROR - API Secret required for private endpoints
+2026-02-03 09:50:56,014 - bot.orders - INFO - Placing order: BTCUSDT SELL LIMIT 0.001 70000.0
+2026-02-03 09:50:56,014 - bot.orders - ERROR - API Secret required for private endpoints
